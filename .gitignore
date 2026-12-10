@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.ccx
+build/
+test-project/
+assets/test/*.mp4
+assets/test/*.wav
+assets/sfx/
+engine/requirements.lock.txt
+/tools/
+assets/test/podcast/*.mp4
+assets/test/podcast/*.wav
